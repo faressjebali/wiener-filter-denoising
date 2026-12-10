@@ -1,0 +1,4 @@
+# The LaTeX report is documentation: GitHub's language bar should show the MATLAB and Python code
+*.tex linguist-documentation
+sections/** linguist-documentation
+latexmkrc linguist-documentation
