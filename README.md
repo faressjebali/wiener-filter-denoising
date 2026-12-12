@@ -66,3 +66,7 @@ TP2_Matlab/       MATLAB scripts, one folder per part (Partie2, Partie3, Partie4
   python pesq_synthese.py
   ```
 - **Report:** `latexmk` at the root builds `main.pdf`.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
